@@ -1,0 +1,27 @@
+{
+  "name": "urp-hc-playwright",
+  "version": "1.0.0",
+  "description": "Playwright automation suite for URP-HC portal",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:sanity": "npx playwright test --project=sanity",
+    "test:smoke": "npx playwright test --project=smoke",
+    "test:functional": "npx playwright test --project=functional",
+    "test:e2e": "npx playwright test --project=e2e",
+    "test:allure": "npx playwright test && npm run allure:report",
+    "allure:report": "allure generate --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "allure-commandline": "^2.42.1",
+    "allure-playwright": "^3.10.0",
+    "dotenv": "^16.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "otplib": "^13.4.1"
+  }
+}
